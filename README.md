@@ -1,1 +1,2 @@
 # Tindog
+TinDog is a responsive landing page for a fun "Tinder for Dogs" concept, built in 2025 using only HTML5, CSS3, and Bootstrap. Designed to practice modern front-end layouts and responsive web design, the site features a clean user interface with a custom navigation bar, interactive testimonial carousel, pricing cards, and call-to-action download sections that adapt smoothly across mobile, tablet, and desktop screens.
